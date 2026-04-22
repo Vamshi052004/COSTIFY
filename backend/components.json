@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Arduino Uno",
+    "category": "Microcontroller",
+    "price": 500
+  },
+  {
+    "name": "Arduino Nano",
+    "category": "Microcontroller",
+    "price": 350
+  },
+  {
+    "name": "Raspberry Pi 4",
+    "category": "Microcomputer",
+    "price": 6000
+  },
+  {
+    "name": "ESP8266 WiFi Module",
+    "category": "Communication",
+    "price": 250
+  },
+  {
+    "name": "ESP32",
+    "category": "Microcontroller",
+    "price": 450
+  },
+  {
+    "name": "Breadboard",
+    "category": "Prototyping",
+    "price": 120
+  },
+  {
+    "name": "Jumper Wires",
+    "category": "Prototyping",
+    "price": 80
+  },
+  {
+    "name": "LED Pack",
+    "category": "Basic Components",
+    "price": 50
+  },
+  {
+    "name": "Resistor Kit",
+    "category": "Basic Components",
+    "price": 100
+  },
+  {
+    "name": "Capacitor Kit",
+    "category": "Basic Components",
+    "price": 150
+  },
+  {
+    "name": "Ultrasonic Sensor HC-SR04",
+    "category": "Sensor",
+    "price": 150
+  },
+  {
+    "name": "IR Sensor",
+    "category": "Sensor",
+    "price": 120
+  },
+  {
+    "name": "Temperature Sensor LM35",
+    "category": "Sensor",
+    "price": 90
+  },
+  {
+    "name": "Servo Motor",
+    "category": "Motor",
+    "price": 200
+  },
+  {
+    "name": "DC Motor",
+    "category": "Motor",
+    "price": 150
+  },
+  {
+    "name": "Motor Driver L298N",
+    "category": "Driver",
+    "price": 180
+  },
+  {
+    "name": "Relay Module",
+    "category": "Switching",
+    "price": 120
+  },
+  {
+    "name": "LCD 16x2 Display",
+    "category": "Display",
+    "price": 180
+  },
+  {
+    "name": "OLED Display",
+    "category": "Display",
+    "price": 300
+  },
+  {
+    "name": "Power Supply Module",
+    "category": "Power",
+    "price": 200
+  }
+]
